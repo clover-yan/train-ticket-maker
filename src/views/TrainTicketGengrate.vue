@@ -1,8 +1,17 @@
 <template>
   <div class="min-h-screen bg-gray-50 p-4 sm:p-6">
-    <h1 class="text-[clamp(1.5rem,5vw,2.5rem)] font-bold text-gray-800 mb-4 text-center">
+    <h1 class="text-[clamp(1.5rem,5vw,2.5rem)] font-bold text-gray-800 mb-2 text-center">
       车票信息编辑
     </h1>
+    <div class="max-w-3xl mx-auto mb-6 px-4 py-3 rounded-md border border-red-200 bg-red-50 text-sm leading-relaxed text-red-700">
+      <p class="font-semibold mb-1">仅供爱好者创作留念</p>
+      <p>
+        本工具仅用于学习交流与个人纪念，与中国国家铁路集团有限公司及任何铁路部门均无关联。自 2020 年 6 月电子客票在全国推广以来，纸质车票已不再是乘车凭证，票面印有「仅供报销使用」字样；2025 年 10 月 1 日起，纸质报销凭证亦由电子发票取代。
+      </p>
+      <p class="mt-1">
+        本项目生成的图片不具备任何票据效力，不得用于进站乘车、报销、退票、改签，也不得作为任何形式的凭证出示，严禁用于伪造、欺诈、逃票、倒卖等违法活动。车票样式的相关权利归权利人所有。使用者应自行承担因不当使用产生的一切后果。
+      </p>
+    </div>
 
     <div class="max-w-6xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
