@@ -30,7 +30,7 @@
         >
 
           <!-- 顶部栏：红色车票隐藏 -->
-          <div class="topbar flex items-center justify-between tracking-[0.3px]" v-if="showHeader()">
+          <div class="topbar flex items-center justify-between tracking-[0.3px]" v-if="!isRed">
             <div class="serial text-[#e35757] font-semibold">{{ serial }}</div>
             <div class="gate" v-if="gate">检票：{{ gate }}</div>
           </div>
